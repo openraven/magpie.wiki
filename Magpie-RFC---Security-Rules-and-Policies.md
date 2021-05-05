@@ -7,7 +7,7 @@
 ### Magpie
 Today, Open Raven’s Magpie framework (https://github.com/openraven/magpie) can  discover AWS resources and either persist them to PostgreSQL or output JSON. The new Magpie Policy Engine will also be able to apply policies against the persisted discovery data. This data forms the basis of a modern Cloud Security Posture Manager (CSPM)--Magpie Security Rules and Security Policies. 
 
-This document describes the planned approach and is published for community comments,  which can be made on the Open Raven Research Slack channel.
+This document describes the planned approach and is published for community comments,  which can be made on the [Open Raven Research Slack channel](https://join.slack.com/t/open-raven-research/shared_invite/zt-np27xiev-N5rL4AcTmrQt8YkE81BIaw).
 
 ## Components
 ### Policies
@@ -197,3 +197,4 @@ All Policy Engine configuration will take place within the existing Magpie confi
 
 A default configuration will be provided with the Magpie distribution.
 
+### Stay tuned for future updates and come join us for real discussions in the Open Raven Research Slack channel.
