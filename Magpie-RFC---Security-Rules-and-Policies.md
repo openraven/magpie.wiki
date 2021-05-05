@@ -197,4 +197,4 @@ All Policy Engine configuration will take place within the existing Magpie confi
 
 A default configuration will be provided with the Magpie distribution.
 
-### Stay tuned for future updates and come join us for real discussions in the Open Raven Research Slack channel.
+### Stay tuned for future updates and come join us for real discussions in the [Open Raven Research Slack channel](https://join.slack.com/t/open-raven-research/shared_invite/zt-np27xiev-N5rL4AcTmrQt8YkE81BIaw).
