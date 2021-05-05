@@ -9,7 +9,7 @@ Google provides features services list. It seems like a good idea to support the
 - Compute Engine
 - Cloud Storage
 - Cloud SDK
-- CLoud SQL
+- Cloud SQL
 - Google Kubernates Engine
 - BigQuerry
 - Cloud CDN
