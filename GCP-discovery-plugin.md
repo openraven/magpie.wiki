@@ -41,6 +41,10 @@ More detailed information available here https://cloud.google.com/java/docs/setu
 #  Authentication methods
 If no credentails are specified in code. GCP will look for credentials in environment varialbes such as GOOGLE_APPLICATION_CREDENTIALS
 
+To set this variable use:
+```
+export GOOGLE_APPLICATION_CREDENTIALS=PATH_TO_CREDENTIALS_JSON_FILE
+```
 # Top services to support
 Google provides featured services list. It seems like a good idea to support them out of the box. Those are:
 - Compute Engine
