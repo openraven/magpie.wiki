@@ -10,7 +10,11 @@ Required maven dependencies are as follows:
       <type>pom</type>
       <scope>import</scope>
     </dependency>
+.
+.
+.
   </dependencies>
+
 </dependencyManagement>
 
 <dependencies>
@@ -25,7 +29,7 @@ Similar to AWS each service have different dependency. In above example it's big
 
 Example usage:
 ```
-// Lists tables in the current instance.
+// Lists bigdata tables in the current instance.
 try {
   List<String> tableIds = adminClient.listTables();
   for (String tableId : tableIds) {
@@ -41,7 +45,7 @@ More detailed information available here https://cloud.google.com/java/docs/setu
 #  Authentication methods
 If no credentails are specified in code. GCP will look for credentials in environment varialbes such as GOOGLE_APPLICATION_CREDENTIALS
 
-To set this variable use:
+To use this authenitication method use save .json file with authentication key to file then set:
 ```
 export GOOGLE_APPLICATION_CREDENTIALS=PATH_TO_CREDENTIALS_JSON_FILE
 ```
