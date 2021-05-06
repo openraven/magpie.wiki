@@ -18,3 +18,6 @@ Google provides features services list. It seems like a good idea to support the
 - Cloud Run
 - Anthos
 - Cloud Functions
+
+# Persistence
+For persistance the logical solution is to create class similar to AWSResource flow, but with more general member class names to fit GCP and other cloud services in future
