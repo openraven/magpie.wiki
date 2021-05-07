@@ -69,7 +69,7 @@ Api references here https://cloud.google.com/java/docs/reference
 For persistance the logical solution is to create class similar to AWSResource flow, but with more general member and class names to fit GCP and other cloud services in future
 
 ```
-public abstract class CloudResource {
+public class CloudResource {
   public String uniqueId;
   public String resourceName;
   public String resourceId;
