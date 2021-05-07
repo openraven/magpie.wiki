@@ -50,19 +50,19 @@ To use this authenitication method use save .json file with authentication key t
 export GOOGLE_APPLICATION_CREDENTIALS=PATH_TO_CREDENTIALS_JSON_FILE
 ```
 # Top services to support
-Google provides featured services list. It seems like a good idea to support them out of the box. Those are:
-- Compute Engine
-- Cloud Storage
-- Cloud SDK
-- Cloud SQL
-- Google Kubernates Engine
-- BigQuerry
-- Cloud CDN
-- Dataflow
-- Operations
-- Cloud Run
-- Anthos
-- Cloud Functions
+Some popular services we should start with:
+- Google Kubernates Engine - listClusters()
+- BigQuerry - listDatasets()
+- Cloud Functions - listFunctions()
+- Secret Manager - listSecrets()
+- Memorystore for Redis - listInstances()
+- Google Cloud Memcache - listInstances()
+- IoT Core - listDevices()
+- Data Catalog - listEntities()
+- Cloud Tasks - listTask(), listQueues()
+- Cloud Key Management Service - listCryptoKeys()
+- BigTable - listInstances(), listClusters()
+- AutoML - listModels(), listDatasets()
 
 Api references here https://cloud.google.com/java/docs/reference
 # Persistence
