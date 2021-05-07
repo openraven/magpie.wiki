@@ -67,3 +67,25 @@ Some popular services we should start with:
 Api references here https://cloud.google.com/java/docs/reference
 # Persistence
 For persistance the logical solution is to create class similar to AWSResource flow, but with more general member and class names to fit GCP and other cloud services in future
+
+```
+public abstract class CloudResource {
+  public String uniqueId;
+  public String resourceName;
+  public String resourceId;
+  public String resourceType;
+  public String region;
+  public String accountId;
+  public String createdIso;
+  public String updatedIso;
+  public String discoverySessionId;
+  public String documentId;
+  public Long maxSizeInBytes = null;
+  public Long sizeInBytes = null;
+
+  public JsonNode configuration;
+  public JsonNode supplementaryConfiguration;
+  public JsonNode tags;
+  public JsonNode discoveryMeta;
+}
+```
