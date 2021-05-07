@@ -70,6 +70,7 @@ For persistance the logical solution is to create class similar to AWSResource f
 
 ```
 public class CloudResource {
+  public String documentId;
   public String uniqueId;
   public String resourceName;
   public String resourceId;
