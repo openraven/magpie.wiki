@@ -56,7 +56,7 @@ Some popular services we should start with:
 - Cloud Functions - listFunctions()
 - Secret Manager - listSecrets()
 - Memorystore for Redis - listInstances()
-- Google Cloud Memcache - listInstances()
+- Memorystore for Memcache - listInstances()
 - IoT Core - listDevices()
 - Data Catalog - listEntities()
 - Cloud Tasks - listTask(), listQueues()
