@@ -80,7 +80,6 @@ public class CloudResource {
   public String createdIso;
   public String updatedIso;
   public String discoverySessionId;
-  public String documentId;
   public Long maxSizeInBytes = null;
   public Long sizeInBytes = null;
 
