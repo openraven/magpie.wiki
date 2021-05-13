@@ -1,9 +1,10 @@
 # Magpie CSPM Tech Spec
 This document describes the the technical specifications for Magpie CSPM. It's based on the earlier [Magpie RFC](https://github.com/openraven/magpie/wiki/Magpie-RFC---Security-Rules-and-Policies). Where this doc differs from the RFC, this one takes precedence.
 
-
-
 This document dives into the `magpie-policy` implementation, as the existing `magpie` executable will be renamed `magpie-discovery` and its behavior is already implemented.
+
+
+![Magpie CSPM Flow](https://github.com/openraven/magpie/raw/main/.github/magpie-cspm-flow_v2.png)
 
 The Magpie Policy flow can be divided into three stages that are executed sequentially:
 
