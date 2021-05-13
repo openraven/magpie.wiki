@@ -90,5 +90,5 @@ Archive:  magpie-0.1.0-SNAPSHOT.zip
   inflating: magpie-0.1.0-SNAPSHOT/plugins/magpie-json-0.1.0-SNAPSHOT.jar  
   inflating: magpie-0.1.0-SNAPSHOT/plugins/magpie-persist-0.1.0-SNAPSHOT.jar  
   inflating: magpie-0.1.0-SNAPSHOT/plugins/plugins.txt  
-  inflating: magpie-0.1.0-SNAPSHOT/magpie-cli.jar  
+  inflating: magpie-0.1.0-SNAPSHOT/magpie-cli.jar  <-- Contains two main classes (discovery, policy)
 ```
