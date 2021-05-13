@@ -57,8 +57,38 @@ Before each run, the Policy Acquisition Service should either do a `git clone` i
 ### Local Repository
 These are considered static folders. If they are missing an error should be thrown but otherwise no updates are attempted (there is no git source to pull from).
 
-
-
-
-
 Magpie's `config.yaml` specifies the policies that should be loaded, while the policy files specify the rules.
+
+## Build Assembly
+`magpie-parent/magpie-cli` currently packages up a single fat jar, while the assembly builds a distribution zip with the following format:
+```
+10:05 $ unzip magpie-0.1.0-SNAPSHOT.zip 
+Archive:  magpie-0.1.0-SNAPSHOT.zip
+   creating: magpie-0.1.0-SNAPSHOT/
+   creating: magpie-0.1.0-SNAPSHOT/plugins/
+  inflating: magpie-0.1.0-SNAPSHOT/logging.xml  
+  inflating: magpie-0.1.0-SNAPSHOT/magpie  
+  inflating: magpie-0.1.0-SNAPSHOT/config.yaml  
+  inflating: magpie-0.1.0-SNAPSHOT/plugins/magpie-aws-0.1.0-SNAPSHOT.jar  
+  inflating: magpie-0.1.0-SNAPSHOT/plugins/magpie-json-0.1.0-SNAPSHOT.jar  
+  inflating: magpie-0.1.0-SNAPSHOT/plugins/magpie-persist-0.1.0-SNAPSHOT.jar  
+  inflating: magpie-0.1.0-SNAPSHOT/plugins/plugins.txt  
+  inflating: magpie-0.1.0-SNAPSHOT/magpie-cli.jar  
+```
+
+This setup used a single executable (shell) script `magpie`.  The new setup should instead have two shell scripts that each execute a different class (one for discovery, another for policy).  Instead it should look like:
+```
+10:05 $ unzip magpie-0.1.0-SNAPSHOT.zip 
+Archive:  magpie-0.1.0-SNAPSHOT.zip
+   creating: magpie-0.1.0-SNAPSHOT/
+   creating: magpie-0.1.0-SNAPSHOT/plugins/
+  inflating: magpie-0.1.0-SNAPSHOT/logging.xml  
+  inflating: magpie-0.1.0-SNAPSHOT/magpie-discovery  <-- Former 'magpie' with a new name
+  inflating: magpie-0.1.0-SNAPSHOT/magpie-policy     <-- New script to execute magpie policy
+  inflating: magpie-0.1.0-SNAPSHOT/config.yaml  
+  inflating: magpie-0.1.0-SNAPSHOT/plugins/magpie-aws-0.1.0-SNAPSHOT.jar  
+  inflating: magpie-0.1.0-SNAPSHOT/plugins/magpie-json-0.1.0-SNAPSHOT.jar  
+  inflating: magpie-0.1.0-SNAPSHOT/plugins/magpie-persist-0.1.0-SNAPSHOT.jar  
+  inflating: magpie-0.1.0-SNAPSHOT/plugins/plugins.txt  
+  inflating: magpie-0.1.0-SNAPSHOT/magpie-cli.jar  
+```
