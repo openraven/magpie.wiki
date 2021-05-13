@@ -58,7 +58,7 @@ Some popular services we should start with:
 - Memorystore for Redis - listInstances()
 - Memorystore for Memcache - listInstances()
 - IoT Core - listDevices()
-- Data Catalog - listEntities()
+- Data Catalog - listEntries()
 - Cloud Tasks - listTask(), listQueues()
 - Cloud Key Management Service - listCryptoKeys()
 - BigTable - listInstances(), listClusters()
