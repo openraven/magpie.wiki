@@ -22,7 +22,7 @@ This is a simple proposal to update the policies and rules system to make it eas
 * The ruleID should follow the naming format of the target and a sequential integer in snake case i.e. aws_001 or K8_009. The description should not reference a section of a policy).
 * The ruleName should be a short human readable description in free form. 
 
-Question
+**Question**
 - Why do we need version numbers in the files if we are managing in git ?
 
 
