@@ -1,10 +1,10 @@
 This is a simple proposal to update the policies and rules system to make it easier for security engineers developing and using them. 
 
 **Assumptions**
-* We are multi-cloud and well likely have rules that span cloud and native technologies i.e. for databases or K8.
+* We are multi-cloud and we will likely have rules that span cloud and native technologies i.e. for databases or K8.
 * There is a one to one relationship for policies and rules that describe them.
 
-**Storage **
+**Storage**
 * The default repo for polices and rules will be renamed to cspm-kb.git.
 * All policies and rules will be in single repo with a single /rules and a single /policies folders. Users can PR the main repo or fork / clone and point to theirs. Each policy and rule is in its own file.
 
