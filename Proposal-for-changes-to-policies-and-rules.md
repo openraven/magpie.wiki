@@ -2,9 +2,7 @@ This is a simple proposal to update the policies and rules system to make it eas
 
 **Assumptions**
 * We are multi-cloud and we will likely have rules that span cloud and native technologies i.e. for databases or K8.
-* There is a one to one relationship for policies and rules that describe them. 
-
-_(I'm going to nitpick, it's many-to-many because each policy lists many rules, and each rule can be referenced by many policies - Jason)_
+* There is a many-to-many relationship for policies and rules that describe them. 
 
 **Storage**
 * The default repo for polices and rules will be renamed to cspm-kb.git.
