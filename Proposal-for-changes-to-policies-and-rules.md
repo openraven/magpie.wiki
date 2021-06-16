@@ -10,8 +10,8 @@ This is a simple proposal to update the policies and rules system to make it eas
 
 **Policy Format**
 * Policy files should follow a naming format using a short description in snake case ie aws_cis_benchamarks_1.
-* Policies will have a flag with true and false options. Given you pass the cspm-kb repo to the scanner this makes it easy to enable or disable a specific policy and avoid duplicate rule evaluations. I can't see this being used much as evaluation should be cheap, more at a rule level (see below) but feels like sensible future proofing. _(Unsure what you mean by this, Policies already have an enabled flag in the YAML definition. Or did you mean in the Magpie config? - Jason)_
-* Policies will list rules using the ruleID, ruleName and the GUID. _(So we need to list 3 pieces of information to add a rule?  Using the straight up file name would be much easier than trying to ensure all the identifiers match - Jason )_
+* Policies will have a flag with true and false options. Given you pass the cspm-kb repo to the scanner this makes it easy to enable or disable a specific policy and avoid duplicate rule evaluations. I can't see this being used much as evaluation should be cheap, more at a rule level (see below) but feels like sensible future proofing. 
+* Policies will list rules using the file name. Given we have a rule naming format it should be obvious what it is. 
 * Rename refID to policyID
 * Rename name to policyName
 
